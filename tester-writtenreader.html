@@ -1,0 +1,139 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>The Written Reader: Tester feedback</title><style>
+*{box-sizing:border-box}
+body{margin:0;background:#fff;color:#111;font-family:system-ui,-apple-system,"Segoe UI",Arial,sans-serif;font-size:18px;line-height:1.5}
+main{max-width:760px;margin:0 auto;padding:16px}
+h1{font-size:28px;line-height:1.25;margin:.3em 0}
+h2{font-size:21px;line-height:1.3;margin:0 0 .4em}
+.q{border:1px solid #888;border-radius:8px;padding:14px;margin:16px 0}
+.hint{margin:.1em 0 .6em;color:#333;font-size:16px}
+label.opt{display:flex;align-items:center;gap:10px;min-height:44px;padding:6px 10px;margin:6px 0;border:1px solid #999;border-radius:6px;cursor:pointer}
+label.opt span{min-width:0}
+label.opt:has(input:checked){background:#fff1b8;border:2px solid #111}
+input[type=radio],input[type=checkbox]{width:22px;height:22px;flex:none;accent-color:#111;margin:0}
+textarea{display:block;width:100%;font-size:17px;border:1px solid #666;border-radius:6px;padding:8px;margin:6px 0;font-family:inherit;min-height:110px}
+textarea.short{min-height:88px}
+.tl{display:block;margin:8px 0}
+button.big{font:inherit;font-weight:600;min-height:48px;width:100%;margin:6px 0;border:2px solid #111;border-radius:8px;background:#111;color:#fff;cursor:pointer}
+button.sec{background:#fff;color:#111}
+.note{font-size:16px;color:#333}
+</style></head><body><main>
+<div id="formwrap">
+<h1>The Written Reader: Tester feedback</h1>
+<p>Thanks for testing The Written Reader. This takes about 5 minutes.</p>
+<p>Every question is optional.</p>
+<form onsubmit="event.preventDefault()" autocomplete="off">
+<div class="q"><h2>1. Who is filling this out?</h2><p class="hint">Choose one.</p>
+<label class="opt"><input type="radio" name="who" value="Me, I read the paper"><span>Me, I read the paper</span></label>
+<label class="opt"><input type="radio" name="who" value="I'm buying it for someone else"><span>I'm buying it for someone else</span></label>
+</div>
+<div class="q"><h2>2. Signing up was:</h2><p class="hint">Choose one.</p>
+<label class="opt"><input type="radio" name="signup" value="Very easy"><span>Very easy</span></label>
+<label class="opt"><input type="radio" name="signup" value="Easy enough"><span>Easy enough</span></label>
+<label class="opt"><input type="radio" name="signup" value="Hard"><span>Hard</span></label>
+<p class="hint">Optional.</p>
+<label class="tl">What got in the way?<textarea class="short" id="block" autocomplete="off"></textarea></label>
+</div>
+<div class="q"><h2>3. How did you read your paper?</h2><p class="hint">Choose any.</p>
+<label class="opt"><input type="checkbox" name="how" value="Phone"><span>Phone</span></label>
+<label class="opt"><input type="checkbox" name="how" value="Tablet"><span>Tablet</span></label>
+<label class="opt"><input type="checkbox" name="how" value="Computer"><span>Computer</span></label>
+<label class="opt"><input type="checkbox" name="how" value="Printed at home"><span>Printed at home</span></label>
+</div>
+<div class="q"><h2>4. Reading on a screen was:</h2><p class="hint">Choose one.</p>
+<label class="opt"><input type="radio" name="screen" value="Easy"><span>Easy</span></label>
+<label class="opt"><input type="radio" name="screen" value="OK"><span>OK</span></label>
+<label class="opt"><input type="radio" name="screen" value="Hard"><span>Hard</span></label>
+<label class="opt"><input type="radio" name="screen" value="I didn't read it on a screen"><span>I didn't read it on a screen</span></label>
+</div>
+<div class="q"><h2>5. Printing at home:</h2><p class="hint">Choose one.</p>
+<label class="opt"><input type="radio" name="print" value="Worked well"><span>Worked well</span></label>
+<label class="opt"><input type="radio" name="print" value="Worked, with some trouble"><span>Worked, with some trouble</span></label>
+<label class="opt"><input type="radio" name="print" value="Didn't work"><span>Didn't work</span></label>
+<label class="opt"><input type="radio" name="print" value="I didn't print it"><span>I didn't print it</span></label>
+<p class="hint">Optional.</p>
+<label class="tl">What happened?<textarea class="short" id="happened" autocomplete="off"></textarea></label>
+</div>
+<div class="q"><h2>6. Length (24 pages):</h2><p class="hint">Choose one.</p>
+<label class="opt"><input type="radio" name="length" value="Too short"><span>Too short</span></label>
+<label class="opt"><input type="radio" name="length" value="About right"><span>About right</span></label>
+<label class="opt"><input type="radio" name="length" value="Too long"><span>Too long</span></label>
+</div>
+<div class="q"><h2>7. Type size:</h2><p class="hint">Choose one.</p>
+<label class="opt"><input type="radio" name="typesize" value="Too small"><span>Too small</span></label>
+<label class="opt"><input type="radio" name="typesize" value="About right"><span>About right</span></label>
+<label class="opt"><input type="radio" name="typesize" value="Too large"><span>Too large</span></label>
+</div>
+<div class="q"><h2>8. The personal pages (chosen topics and city) fit the reader:</h2><p class="hint">Choose one.</p>
+<label class="opt"><input type="radio" name="fit" value="Very well"><span>Very well</span></label>
+<label class="opt"><input type="radio" name="fit" value="Somewhat"><span>Somewhat</span></label>
+<label class="opt"><input type="radio" name="fit" value="Not really"><span>Not really</span></label>
+<p class="hint">Optional.</p>
+<label class="tl">What would make them fit better?<textarea class="short" id="fitbetter" autocomplete="off"></textarea></label>
+</div>
+<div class="q"><h2>9. Did you notice any mistakes, such as wrong facts, typos, missing pages or the wrong city or weather?</h2><p class="hint">Choose one.</p>
+<label class="opt"><input type="radio" name="mistakes" value="No"><span>No</span></label>
+<label class="opt"><input type="radio" name="mistakes" value="Yes"><span>Yes</span></label>
+<p class="hint">Optional.</p>
+<label class="tl">Where?<textarea class="short" id="where" autocomplete="off"></textarea></label>
+</div>
+<div class="q"><h2>10. Would you pay for The Written Reader?</h2><p class="hint">Choose one.</p>
+<label class="opt"><input type="radio" name="pay" value="Yes"><span>Yes</span></label>
+<label class="opt"><input type="radio" name="pay" value="Maybe"><span>Maybe</span></label>
+<label class="opt"><input type="radio" name="pay" value="No"><span>No</span></label>
+</div>
+<div class="q"><h2>11. What monthly price feels fair?</h2><p class="hint">Choose one.</p>
+<label class="opt"><input type="radio" name="price" value="Under $5"><span>Under $5</span></label>
+<label class="opt"><input type="radio" name="price" value="$5 to $9"><span>$5 to $9</span></label>
+<label class="opt"><input type="radio" name="price" value="$10 to $14"><span>$10 to $14</span></label>
+<label class="opt"><input type="radio" name="price" value="$15 to $19"><span>$15 to $19</span></label>
+<label class="opt"><input type="radio" name="price" value="$20 or more"><span>$20 or more</span></label>
+<label class="opt"><input type="radio" name="price" value="Not sure"><span>Not sure</span></label>
+</div>
+<div class="q"><h2>12. Anything else you'd like us to know?</h2><p class="hint">Optional.</p>
+<textarea aria-label="Anything else you'd like us to know?" id="anything"></textarea>
+</div>
+</form>
+<p class="note">Your answers are used only to improve The Written Reader and remain private.</p>
+<p class="note" style="font-weight:600;font-size:18px">Thank you, this will help shape your next paper.</p>
+<button type="button" class="big" id="sendbtn" onclick="send()">Complete and send</button>
+</div>
+<div id="thanks" style="display:none" role="status"><div id="okv" style="display:none"><h1>Thank you, sent.</h1><p>Your answers were sent. You can close this page.</p></div>
+<div id="failv" style="display:none"><h1>We could not send your answers.</h1><p>Nothing was lost. Please try one of these:</p>
+<button type="button" class="big" onclick="openMail()">Send by email instead (email app will open)</button>
+<button type="button" class="big sec" onclick="copyIt()">Copy answers</button><p id="msg" role="status" style="font-weight:bold"></p><pre id="pre" style="display:none"></pre>
+<button type="button" class="big sec" onclick="edit()">Back to the form</button></div></div>
+</main><script>
+const E="divad.bot+journal@mail.grokbot.com",SUBJ="The Written Reader tester feedback",HEAD="THE WRITTEN READER: TESTER FEEDBACK";
+const v=s=>document.querySelector(s).value.trim();
+const r=n=>{const e=document.querySelector('input[name="'+n+'"]:checked');return e?e.value:'';};
+const c=n=>[...document.querySelectorAll('input[name="'+n+'"]:checked')].map(e=>e.value).join('; ');
+const A=x=>x||'(unanswered)';
+function build(){let t=HEAD+'\n\n';
+t+='1. Who is filling this out? '+A(r('who'))+'\n';
+t+='2. Signing up was: '+A(r('signup'))+'\n';
+t+='   What got in the way? '+A(v('#block'))+'\n';
+t+='3. How did you read your paper? '+A(c('how'))+'\n';
+t+='4. Reading on a screen was: '+A(r('screen'))+'\n';
+t+='5. Printing at home: '+A(r('print'))+'\n';
+t+='   What happened? '+A(v('#happened'))+'\n';
+t+='6. Length (24 pages): '+A(r('length'))+'\n';
+t+='7. Type size: '+A(r('typesize'))+'\n';
+t+='8. The personal pages (chosen topics and city) fit the reader: '+A(r('fit'))+'\n';
+t+='   What would make them fit better? '+A(v('#fitbetter'))+'\n';
+t+='9. Did you notice any mistakes, such as wrong facts, typos, missing pages or the wrong city or weather? '+A(r('mistakes'))+'\n';
+t+='   Where? '+A(v('#where'))+'\n';
+t+='10. Would you pay for The Written Reader? '+A(r('pay'))+'\n';
+t+='11. What monthly price feels fair? '+A(r('price'))+'\n';
+t+="12. Anything else you'd like us to know? "+A(v('#anything'))+'\n\nThank you!';
+return t}
+let TXT='';
+const FS='https://formspree.io/f/xljbqqzw';
+function showThanks(ok){document.getElementById('formwrap').style.display='none';document.getElementById('thanks').style.display='block';document.getElementById('okv').style.display=ok?'block':'none';document.getElementById('failv').style.display=ok?'none':'block';window.scrollTo(0,0)}
+function send(){TXT=build();document.getElementById('pre').textContent=TXT;const b=document.getElementById('sendbtn');b.disabled=true;b.textContent='Sending...';
+fetch(FS,{method:'POST',headers:{'Accept':'application/json','Content-Type':'application/json'},body:JSON.stringify({_subject:SUBJ,message:TXT})})
+.then(res=>{if(!res.ok)throw new Error('x');showThanks(true)}).catch(()=>{showThanks(false)}).finally(()=>{b.disabled=false;b.textContent='Complete and send'})}
+function openMail(){location.href='mailto:'+E+'?subject='+encodeURIComponent(SUBJ)+'&body='+encodeURIComponent(TXT)}
+function edit(){document.getElementById('thanks').style.display='none';document.getElementById('formwrap').style.display='block'}
+function copyIt(){const t=TXT,m=document.getElementById('msg');
+(navigator.clipboard?navigator.clipboard.writeText(t):Promise.reject()).then(()=>m.textContent='Copied. You can paste it into an email.').catch(()=>{const a=document.createElement('textarea');a.value=t;document.body.appendChild(a);a.select();try{document.execCommand('copy');m.textContent='Copied.'}catch(e){m.textContent='Please select the text above and copy it.'}a.remove()})}
+</script></body></html>

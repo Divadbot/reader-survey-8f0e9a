@@ -2,7 +2,7 @@
   "private": true,
   "type": "module",
   "scripts": {
-    "test": "node tests/followup-3.mjs"
+    "test": "node tests/followup-3.mjs && node tests/tester-writtenreader.mjs"
   },
   "devDependencies": {
     "puppeteer-core": "^24.43.1"
